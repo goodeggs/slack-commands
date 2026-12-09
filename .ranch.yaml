@@ -7,3 +7,6 @@ processes:
     command: node index.js
     count: 2
     memory: 256
+    balancer: shared
+    hosts:
+      - slack-commands.goodeggs.com
